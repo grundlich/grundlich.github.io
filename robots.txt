@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tomek.au/grundlich-website/sitemap.xml
+Sitemap: https://grundlich.github.io/sitemap.xml
