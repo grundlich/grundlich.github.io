@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tomek-i.github.io/grundlich-website/sitemap.xml
