@@ -1,0 +1,1 @@
+function e(e,t){let n=new URLSearchParams(e).get(`topic`);return n&&t.includes(n)?n:void 0}function t(e,t,n){if(t.length!==n.length)throw Error(`Contact topic lists must have the same length in every language`);let r=t.indexOf(e);return r===-1?void 0:n[r]}export{t as n,e as t};
