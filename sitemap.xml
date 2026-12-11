@@ -16,11 +16,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/"/>
-  </url>
-  <url>
     <loc>https://grundlich.github.io/ueber-uns/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/ueber-uns/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/about/"/>
@@ -46,11 +41,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/"/>
-  </url>
-  <url>
     <loc>https://grundlich.github.io/en/about/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/ueber-uns/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/about/"/>
@@ -59,6 +49,11 @@
     <loc>https://grundlich.github.io/en/contact/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/contact/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/leistungen/agile-projektbegleitung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/agile-projektbegleitung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/agile-project-support/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/ki-automatisierung/</loc>
@@ -71,9 +66,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/custom-software/"/>
   </url>
   <url>
+    <loc>https://grundlich.github.io/leistungen/modernisierung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/modernisierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/modernisation/"/>
+  </url>
+  <url>
     <loc>https://grundlich.github.io/leistungen/betrieb/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/betrieb/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/operations/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/services/agile-project-support/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/agile-projektbegleitung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/agile-project-support/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/ai-automation/</loc>
@@ -86,59 +91,94 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/custom-software/"/>
   </url>
   <url>
+    <loc>https://grundlich.github.io/en/services/modernisation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/modernisierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/modernisation/"/>
+  </url>
+  <url>
     <loc>https://grundlich.github.io/en/services/operations/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/betrieb/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/operations/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/projekte/terminplattform-praxisgruppe/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/terminplattform-praxisgruppe/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/clinic-booking-platform/"/>
+    <loc>https://grundlich.github.io/projekte/individuelles-reporting/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/custom-reporting/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/projekte/kundenportal-maschinenbau/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kundenportal-maschinenbau/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/customer-portal-machine-builder/"/>
+    <loc>https://grundlich.github.io/projekte/kanzlei-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/law-firm-crm/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/projekte/ki-assistent-angebote/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-assistent-angebote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-proposal-assistant/"/>
+    <loc>https://grundlich.github.io/projekte/microservices-konsolidierung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/microservices-consolidation/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/projects/clinic-booking-platform/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/terminplattform-praxisgruppe/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/clinic-booking-platform/"/>
+    <loc>https://grundlich.github.io/projekte/plattform-modernisierung/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/platform-modernisation/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/projects/customer-portal-machine-builder/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kundenportal-maschinenbau/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/customer-portal-machine-builder/"/>
+    <loc>https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-radio-compliance-mining/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/projects/ai-proposal-assistant/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-assistent-angebote/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-proposal-assistant/"/>
+    <loc>https://grundlich.github.io/projekte/scatter/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/scatter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/scatter/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/blog/ki-im-mittelstand/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/ki-im-mittelstand/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/ai-start-small/"/>
+    <loc>https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/travel-costs-care-provider/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/blog/wann-sich-individuelle-software-lohnt/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/wann-sich-individuelle-software-lohnt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/when-custom-software-is-worth-it/"/>
+    <loc>https://grundlich.github.io/projekte/digitalisierung-weinkellerei/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/winery-digitalisation/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/blog/ai-start-small/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/ki-im-mittelstand/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/ai-start-small/"/>
+    <loc>https://grundlich.github.io/en/projects/custom-reporting/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/custom-reporting/"/>
   </url>
   <url>
-    <loc>https://grundlich.github.io/en/blog/when-custom-software-is-worth-it/</loc>
-    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/blog/wann-sich-individuelle-software-lohnt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/blog/when-custom-software-is-worth-it/"/>
+    <loc>https://grundlich.github.io/en/projects/law-firm-crm/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/law-firm-crm/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/microservices-consolidation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/microservices-consolidation/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/platform-modernisation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/platform-modernisation/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/ai-radio-compliance-mining/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-radio-compliance-mining/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/scatter/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/scatter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/scatter/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/travel-costs-care-provider/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/travel-costs-care-provider/"/>
+  </url>
+  <url>
+    <loc>https://grundlich.github.io/en/projects/winery-digitalisation/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/winery-digitalisation/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/impressum/</loc>
