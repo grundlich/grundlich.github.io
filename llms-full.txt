@@ -1,0 +1,906 @@
+# Gründlich
+
+> AI engineering and digital transformation for enterprises, SMEs, startups and the public sector. Rooted in Germany.
+
+Gründlich is an agency for AI engineering and digital transformation. The site is published in German and English; each section below lists the pages of one language.
+
+## Leistungen (Deutsch)
+
+- [Leistungen](https://grundlich.github.io/leistungen/): Fünf Kompetenzfelder, ein Team: von KI und Sprach-Integration über Telefonie, Software und Cloud bis zur agilen Steuerung. Wir planen, bauen und betreiben, damit Ihre Lösung auch in Jahren noch zuverlässig läuft.
+
+### [AI Engineering & Voice AI](https://grundlich.github.io/leistungen/ai-engineering-voice-ai/)
+
+Wir bringen KI dorthin, wo sie messbar Arbeit abnimmt, von Sprachmodellen und RAG bis zu Spracherkennung und Sprachausgabe, mit klarem Blick auf Datenschutz, Kosten und Verlässlichkeit.
+
+Nicht jede Aufgabe braucht KI, und nicht jede KI-Lösung hält, was die Demo verspricht. Wir prüfen zuerst, ob sich ein Einsatz lohnt, und bauen dann Lösungen, die im Alltag zuverlässig funktionieren.
+
+#### Sprachmodelle, RAG und Agenten
+
+Wir binden große Sprachmodelle an Ihre Daten und Systeme an: Assistenten, die auf Ihre Dokumente zugreifen, Auswertungen von E-Mails, Belegen und Gesprächen, und Abläufe, in denen KI Aufgaben vorbereitet und Menschen entscheiden.
+
+#### Sprache und Audio
+
+Spracherkennung, Sprachausgabe und Sprachassistenten gehören zu unserem Alltag. Für regulierte Umgebungen setzen wir auf Wunsch lokale Modelle ein, damit keine Aufnahme Ihr Haus verlässt. Gegen Betrug mit geklonten Stimmen helfen Anti-Spoofing und Sprecher-Verifizierung.
+
+#### Verlässlich im Betrieb
+
+KI-Funktionen werden bei uns getestet wie jede andere Software. Wir messen die Qualität der Antworten, überwachen Kosten und dokumentieren nachvollziehbar, welche Daten wohin fließen.
+
+### [Telekommunikation & Echtzeit-Audio](https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/)
+
+Wir verbinden Telefonanlagen, Contact Center und KI: SIP-, RTP- und MRCP-Integrationen, IVR und Sprachassistenten, die im Gespräch in Echtzeit reagieren.
+
+Telefonie ist für viele Unternehmen noch immer der wichtigste Kanal zum Kunden. Wir sorgen dafür, dass KI dort ankommt, wo die Gespräche stattfinden: in der Telefonanlage und im Contact Center.
+
+#### Protokolle, die wir sprechen
+
+SIP, SDP, RTP, MRCPv2 und SIPREC sind die Grundlage jeder Sprachintegration. Wir kennen sie aus der Praxis, mit Asterisk, FreeSWITCH und UniMRCP, und binden Spracherkennung, Sprachausgabe und Sprachmodelle über diese Schnittstellen an.
+
+#### Sprachassistenten im Gespräch
+
+Ein Sprachassistent am Telefon muss schnell antworten, Unterbrechungen verstehen und bei Bedarf an einen Menschen übergeben. Wir bauen IVR-Abläufe und Assistenten, die genau das können, und messen Latenz und Erkennungsqualität im laufenden Betrieb.
+
+#### Sicherheit in der Telefonie
+
+Geklonte Stimmen sind ein wachsendes Risiko für Banken, Versicherer und Contact Center. Wir integrieren die Erkennung manipulierter Stimmen und die Sprecher-Verifizierung direkt in den Gesprächsablauf.
+
+### [Full-Stack, Backend & Schnittstellen](https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/)
+
+Wir entwickeln Webanwendungen, Backends und Schnittstellen, die mit Ihrem Geschäft wachsen, von der Datenbank bis zur Oberfläche aus einer Hand.
+
+Standardsoftware passt selten genau zu den Abläufen, die Ihr Unternehmen ausmachen. Wir bauen Software, die genau dort ansetzt, und verbinden sie sauber mit den Systemen, die Sie schon haben.
+
+#### Von der Datenbank bis zur Oberfläche
+
+Wir arbeiten mit TypeScript, React und Next.js im Frontend, mit Go, C# / .NET, Node.js und Python im Backend, und mit SQL- und NoSQL-Datenbanken. Die Technik wählen wir nach Ihrem Bedarf und Ihrem Team, nicht nach Mode.
+
+#### Schnittstellen, die halten
+
+Ein großer Teil des Werts entsteht an den Schnittstellen: zu ERP und CRM, zu Zahlungsanbietern wie Stripe und Polar, zu Lager- und Bestellsystemen, zu Single Sign-on und Verzeichnisdiensten. Wir bauen diese Anbindungen robust, mit Tests, Wiederholungen und Monitoring.
+
+#### Gebaut für Wachstum
+
+Lesbarer Code, automatisierte Tests und Dokumentation sind bei uns Standard. So können Sie die Software später selbst weiterentwickeln oder mit uns ausbauen, ohne Lock-in.
+
+### [Digitale Transformation, Cloud, DevOps & ITSM](https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/)
+
+Wir modernisieren Prozesse, Systeme und Betrieb, von der Digitalisierung erster Abläufe über die Migration in die Cloud bis zu Monitoring, FinOps und Service-Management.
+
+Digitale Transformation gelingt nicht mit einem großen Wurf, sondern mit vielen gut geplanten Schritten. Wir verbinden Prozesse, Daten und Technik so, dass jeder Schritt sofort Nutzen bringt.
+
+#### Prozesse und Daten digitalisieren
+
+Wir beginnen bei den Abläufen: Wo gehen Informationen verloren, wo wird doppelt erfasst, welche Maschinendaten liegen ungenutzt herum? Daraus entstehen digitale Prozesse, die Ihre Mitarbeitenden wirklich entlasten.
+
+#### Modernisieren ohne Stillstand
+
+Bestehende Systeme lösen wir Schritt für Schritt ab, statt alles auf einmal neu zu bauen. Wir migrieren auf moderne Cloud- und Serverless-Architekturen und modernisieren .NET-Plattformen, während der Betrieb weiterläuft.
+
+#### Betrieb, Kosten und Service
+
+Wir betreiben Systeme auf AWS, Google Cloud und Azure, mit Kubernetes, CI/CD, Monitoring, Alerting und Backups. Mit FinOps senken wir Cloud-Kosten durch Rightsizing, Reservierungen sowie Code- und Datenbank-Optimierung. Für den Service bauen wir Workflows in Jira Service Management und binden CRM-Systeme wie HubSpot, Salesforce, Dynamics und Zoho an.
+
+### [Product Ownership, Agile Delivery & Business Analysis](https://grundlich.github.io/leistungen/product-ownership-agile-delivery/)
+
+Wir übernehmen Product Ownership, Scrum Mastering und Anforderungsanalyse in Ihren Projekten, oder bauen und führen das Team, das sie umsetzt.
+
+Viele Projekte scheitern nicht an der Technik, sondern an unklaren Anforderungen und fehlender Steuerung. Wir sorgen dafür, dass alle Beteiligten wissen, was gebaut wird, warum, und wann.
+
+#### Product Ownership und Scrum
+
+Wir übernehmen die Rolle des Product Owners oder Scrum Masters in Ihrem Team, auch in großen Organisationen mit vielen Stakeholdern. Wir priorisieren nach Nutzen, halten das Backlog sauber und machen Fortschritt sichtbar.
+
+#### Anforderungen und Business Cases
+
+Mit Design Thinking, Workshops und Anforderungsanalyse machen wir aus einer Idee einen belastbaren Plan: mit Business Case, Umfang, Meilensteinen und einem ehrlichen Aufwandsrahmen.
+
+#### Teams aufbauen und führen
+
+Wenn Sie ein eigenes Engineering-Team aufbauen, helfen wir bei Struktur, Rollen, Prozessen und der Auswahl der richtigen Leute, und führen das Team, bis es selbstständig läuft.
+
+## Spec Review (Deutsch)
+
+- [Der Einstieg: Spec Review](https://grundlich.github.io/leistungen/#spec-review): Zwei Tage, 2.490 € zzgl. MwSt., angerechnet, wenn wir Ihr Projekt umsetzen.
+- [Spec Review anfragen](https://grundlich.github.io/kontakt/?topic=Spec%20Review#message): Bevor Sie in ein Projekt investieren, klären wir in zwei Tagen, was Sie wirklich brauchen. Zum Festpreis und mit einem schriftlichen Ergebnis, das Ihnen auch dann gehört, wenn Sie nicht mit uns weitermachen.
+
+## Branchen (Deutsch)
+
+- [Branchen](https://grundlich.github.io/branchen/): Jede Branche hat ihre eigenen Regeln, Systeme und Risiken. Hier sehen Sie, wo wir zu Hause sind und was wir dort typischerweise tun.
+
+### [Automotive, Mobilität & Smart City](https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/)
+
+Software für Fahrzeuge, Mobilität und vernetzte Städte: von Infotainment-Oberflächen bis zu Smart Parking und Abrechnung.
+
+In der Mobilität treffen Hardware, Echtzeitdaten und anspruchsvolle Nutzer aufeinander. Oberflächen müssen auch im Fahrzeug sofort verständlich sein, Plattformen müssen mit großen Datenmengen und vielen Partnern zurechtkommen.
+
+#### Was wir dort tun
+
+Wir entwickeln Bedienoberflächen und Echtzeit-Dashboards, modernisieren Plattformen und bauen die Prozesse dahinter, von der Buchung bis zur Abrechnung. Für Smart-City-Vorhaben erarbeiten wir mit Design Thinking Use Cases, Business Cases und Prototypen, die eine Entscheidung möglich machen.
+
+### [Telekommunikation & Contact Center](https://grundlich.github.io/branchen/telekommunikation-contact-center/)
+
+Omnichannel-Commerce für Telekommunikationsanbieter und KI im Contact Center, über SIP, RTP und MRCP direkt an der Telefonanlage.
+
+Telekommunikationsanbieter verkaufen über viele Kanäle zugleich, und ihre Contact Center tragen einen großen Teil der Kundenbeziehung. Beides muss zuverlässig zusammenspielen, auch bei hoher Last.
+
+#### Was wir dort tun
+
+Wir arbeiten in agilen Teams an Shop- und Commerce-Plattformen, etwa auf Basis von SAP Hybris, und integrieren Sprachassistenten, Spracherkennung und Sprachausgabe direkt in die Telefonie. Gesprächsdaten werten wir über SIPREC aus, geklonte Stimmen erkennen wir im laufenden Gespräch.
+
+### [Öffentlicher Sektor & Verteidigung](https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/)
+
+Bürger- und Fachportale, Finanzierungsprozesse und Live-Monitoring für Verwaltungen, Kommunen und Verteidigungsprojekte.
+
+Öffentliche Auftraggeber brauchen Software, die lange hält, barrierearm ist und nachvollziehbar entsteht. Anforderungen kommen oft von vielen Stellen, und Daten müssen sicher bleiben.
+
+#### Was wir dort tun
+
+Wir entwickeln Web- und Fachanwendungen für Verwaltungen und kommunale Unternehmen, von Portalen für Bewerbungen und Wohnheime über Finanzierungs- und Darlehensprozesse bis zu Inspektionen im Außendienst. Echtzeit-Ansichten, etwa zur Auslastung von Staudämmen, machen Lagebilder sofort sichtbar.
+
+### [Banking, FinTech & Versicherungen](https://grundlich.github.io/branchen/banking-fintech-versicherungen/)
+
+Zahlungsabwicklung, Betrugserkennung und Finanzierungsprozesse, dazu Schutz vor Voice-Deepfakes und KI auf eigener Infrastruktur.
+
+In der Finanzbranche zählen Ausfallsicherheit, Nachvollziehbarkeit und Datenschutz. Jede Zahlung muss ankommen, jeder Betrugsversuch soll früh auffallen, und sensible Daten dürfen das Haus oft nicht verlassen.
+
+#### Was wir dort tun
+
+Wir bauen ausfallsichere Zahlungs- und Auszahlungsstrecken, Finanzierungs-Workflows und Betrugserkennung gegen Fake-Accounts und auffällige Transaktionen. Für Contact Center von Banken und Versicherern integrieren wir die Erkennung geklonter Stimmen, und KI-Lösungen betreiben wir auf Wunsch mit lokalen Modellen.
+
+### [Handel, E-Commerce & Logistik](https://grundlich.github.io/branchen/handel-e-commerce-logistik/)
+
+Omnichannel-Handel, Marktplätze und Lager- und Bestellschnittstellen, mit Backends, die auch an Spitzentagen halten.
+
+Im Handel entscheidet sich viel an den Übergängen: zwischen Shop und Lager, zwischen Marktplatz und Spedition, zwischen Barcode und Datenbank. Fehler dort kosten Umsatz und Vertrauen.
+
+#### Was wir dort tun
+
+Wir entwickeln Commerce-Plattformen und Marktplätze, binden internationale Lager- und Bestellsysteme an und verarbeiten GS1-Barcodes zuverlässig, bis zur Rückverfolgung einzelner Chargen. Die Backends dahinter bauen wir so, dass sie auch an Spitzentagen halten.
+
+### [Energie, Industrie, Maritim & Hardware](https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/)
+
+Digitalisierung von Prozessen und Maschinendaten, hardwarenahe Systeme und KI, die Energie spart.
+
+In Industrie und Energie laufen viele Prozesse noch auf Papier oder in Insellösungen, obwohl die Maschinen längst Daten liefern. Gleichzeitig muss Software hier mit Hardware, Sensoren und rauen Bedingungen zurechtkommen.
+
+#### Was wir dort tun
+
+Wir digitalisieren Prüf- und Betriebsprozesse, führen Maschinendaten zusammen und machen sie nutzbar, bis zur automatischen Reaktion an der Linie. Hardwarenah arbeiten wir mit Signalverarbeitung, FPGA und Verilog, Sensorik und Firmware, und wir entwickeln KI-Algorithmen, die Energie sparen.
+
+## Use Cases (Deutsch)
+
+- [Use Cases](https://grundlich.github.io/use-cases/): Konkrete Aufgaben, die wir für unsere Kunden lösen, mit den Technologien, die wir dafür einsetzen.
+
+### [Enterprise Voice-AI, Telefonie & Audio-Sicherheit](https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/)
+
+Sprachassistenten und IVR-Integrationen direkt an der Telefonanlage, datenschutzfreundlich auf eigener Infrastruktur und geschützt gegen geklonte Stimmen.
+
+#### KI-Sprachassistenten und IVR
+
+Sprachassistenten für Kundenservice, Terminbuchung, Bestellannahme oder industrielle Sprachsteuerung, angebunden über SIP, SDP, RTP, MRCPv2 und SIPREC, mit UniMRCP, Asterisk und FreeSWITCH.
+
+#### Sprach-KI auf eigener Infrastruktur
+
+On-Premise- und datenschutzorientierte Architekturen mit lokalen Modellen wie Ollama sowie Speech-to-Text und Text-to-Speech, für regulierte Umgebungen, in denen keine Aufnahme das Haus verlassen darf.
+
+#### Audio-Sicherheit
+
+Echtzeit-Erkennung manipulierter oder geklonter Stimmen (Voice Anti-Spoofing und Deepfake Detection), Sprecher-Verifizierung und Audio-Forensik.
+
+### [Skalierbare Plattformen, Payments, Fraud Prevention & Commerce](https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/)
+
+Ausfallsichere Zahlungs- und Auszahlungsstrecken, Betrugserkennung in Echtzeit und Commerce-Plattformen, die an ERP, SSO und LDAP angebunden sind.
+
+#### Zahlungen und Auszahlungen
+
+Ausfallsichere Zahlungs-, Abrechnungs- und Auszahlungs-Pipelines sowie Finanzierungs- und Kredit-Workflows, unter anderem mit Go, Node.js, C# / .NET und Cloud-Services. Zahlungsanbieter wie Stripe und Polar binden wir sauber an, mit Webhooks, Wiederholungen und Abgleich.
+
+#### Betrugserkennung
+
+Echtzeit-Erkennung von Fake-Accounts, Missbrauch durch Rabatte und Mehrfachregistrierungen sowie auffälligen Transaktionsmustern.
+
+#### Commerce und Portale
+
+Omnichannel-Commerce, Kunden- und Bürgerportale, Buchungs- und Marktplatz-Plattformen sowie Anbindungen an SAP Hybris, ERP-Systeme, SSO und LDAP.
+
+### [Digitale Transformation, Cloud, FinOps & ITSM](https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/)
+
+Prozesse und Daten digitalisieren, Altsysteme in die Cloud bringen, Kosten senken und den Service mit klaren Workflows steuern.
+
+#### Transformation von Prozessen und Systemen
+
+Digitale Transformation bestehender Geschäfts- und Betriebsprozesse, inklusive Daten-Digitalisierung, Integration von Maschinendaten, Migration auf moderne Serverless- und Cloud-Architekturen sowie Modernisierung von .NET-Plattformen.
+
+#### Cloud-Betrieb und FinOps
+
+Betrieb und Optimierung auf AWS, Google Cloud und Azure mit Kubernetes, CI/CD, Monitoring, Alerting, Backup und Disaster Recovery sowie SLA-Steuerung. Mit FinOps senken wir Kosten durch Rightsizing, Ressourcen-Analysen, Reservierungsstrategien sowie Code- und Datenbank-Optimierung.
+
+#### Service-Management und CRM
+
+Workflows und Eskalationsprozesse in Jira Service Management, CRM-Integrationen mit HubSpot, Salesforce, Dynamics CRM, Zoho und Airtable sowie Prozessautomatisierung.
+
+### [Smart City, HMI, Edge-AI & hardwarenahe Systeme](https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/)
+
+Von der IoT-Idee bis zum Prototyp: Bedienoberflächen, Echtzeit-Dashboards, Parser und hardwarenahe Systeme mit KI am Rand des Netzes.
+
+#### IoT-Konzepte bis zur Entscheidungsreife
+
+Entwicklung von IoT-Konzepten, Business Cases, Use Cases und Prototypen, etwa für Smart City und Smart Parking, mit Design Thinking bis zur Entscheidungsreife.
+
+#### Oberflächen und Datenverarbeitung
+
+Human-Machine-Interfaces, Infotainment-Oberflächen, Echtzeit-Dashboards, mobile Lösungen für Inspektion und Außendienst sowie spezialisierte Parser und SDKs, zum Beispiel für die Verarbeitung von GS1-Barcodes.
+
+#### Hardwarenah
+
+Signalverarbeitung, Embedded- und Hardware-Prototyping mit FPGA und Verilog, Sensorik und Firmware, Robotik- und Drohnen-Kontexte sowie KI-Algorithmen für mehr Nachhaltigkeit.
+
+## Case Studies (Deutsch)
+
+- [Case Studies](https://grundlich.github.io/projekte/): Ausgewählte Arbeiten aus Sicherheitstechnik, Bergbau, Versicherung, Recht, Automobil, Pflege und Getränkeindustrie. Die meisten Projekte hat unser Team vor der Gründung bei früheren Arbeitgebern umgesetzt. Die Kunden nennen wir deshalb nicht.
+
+### [Scatter: Ideen ehrlich prüfen und bis zum kalkulierbaren Plan bringen](https://grundlich.github.io/projekte/scatter/)
+
+Ein KI-gestütztes SaaS-Produkt, das verstreute Ideen an einem Ort sammelt, sie ehrlich bewertet und daraus die Unterlagen erstellt, mit denen ein Entwickler ein Angebot machen kann.
+
+#### Ausgangslage
+
+Ideen landen überall: in Notizen auf dem Handy, in Dokumenten, Chats und Lesezeichen. Oft gibt es mehrere Fassungen derselben Idee, und niemand weiß, welche die neueste ist.
+
+Wer eine Idee umsetzen lassen will, kommt deshalb meist mit einer losen Notiz. Bevor ein Entwickler ein seriöses Angebot machen kann, fehlen die Antworten auf die wichtigsten Fragen: Wer hat das Problem wirklich, was gibt es schon, und was gehört in die erste Version?
+
+#### Lösung
+
+Wir haben Scatter gebaut, ein SaaS-Produkt, das eine Idee von der ersten Notiz bis zur Übergabe an ein Entwicklerteam begleitet:
+
+- **Sammeln:** Notizen einfügen, Dateien hochladen, per E-Mail oder Browser-Erweiterung erfassen. Die KI trennt Ideen, erkennt Doppelte und verschiedene Fassungen derselben Idee.
+- **Prüfen:** Ein Interview klärt die offenen Fragen, danach folgt ein ehrliches Urteil mit Bewertung, Recherche mit Quellen und neuen Blickwinkeln.
+- **Planen:** Die erste Version wird Entscheidung für Entscheidung gemeinsam mit der KI geformt.
+- **Übergeben:** Am Ende stehen die Unterlagen, mit denen ein Entwickler die Umsetzung kalkulieren kann.
+
+#### Vorgehen
+
+Die KI arbeitet nach festen Regeln. Sie erfindet keine Fakten: Was sie nicht weiß, markiert sie als „zu prüfen“ und sagt, wo man es prüfen kann. Rechtsberatung gibt sie grundsätzlich nicht. Jedes Ergebnis lässt sich wie ein Dokument kommentieren und überarbeiten, und welches KI-Modell für welche Aufgabe eingesetzt wird, entscheiden automatisierte Vergleichstests statt Bauchgefühl.
+
+#### Ergebnis
+
+Scatter ist live, mit einem kostenlosen Einstieg und einem Pro-Abo. Das Produkt zeigt, wie wir KI einsetzen: als Werkzeug, das ehrlich sagt, was es nicht weiß, und dem Menschen die Entscheidung lässt.
+
+### [Individuelles Reporting in fünf Wochen statt vier Monaten](https://grundlich.github.io/projekte/individuelles-reporting/)
+
+Ein Report-Baukasten für eine verteilte Betriebssoftware, mit dem Anwender eigene Auswertungen zusammenstellen, exportieren und automatisch ausführen lassen.
+
+#### Ausgangslage
+
+Ein Kunde des Herstellers brauchte individuelle Auswertungen aus einer verteilten Betriebssoftware und lieferte dafür eine umfangreiche Spezifikation. Die Schätzung lag bei zwei Entwicklern von November bis Januar oder Februar. Die Frist war aber Ende November.
+
+#### Lösung
+
+Wir haben ein Reporting-Modul gebaut, das sich nahtlos in die bestehende Weboberfläche einfügt. Anwender stellen ihre Berichte selbst zusammen:
+
+- Datenbereich wählen, Felder auswählen und umbenennen, filtern, sortieren und einen Zeitraum festlegen
+- Vorschau im Browser, Export als Excel- oder Textdatei
+- Berichte speichern, versionieren und zeitgesteuert automatisch ausführen lassen
+- Rechte pro Aktion, ein vollständiges Protokoll aller Zugriffe und eine Schnittstelle für BI-Werkzeuge
+
+Technisch basiert das Modul auf TypeScript, React, GraphQL und PostgreSQL.
+
+#### Vorgehen
+
+Wir waren zu zweit und haben eng mit der internen IT des Kunden zusammengearbeitet. Gearbeitet wurde nach Scrum: Wir haben die Spezifikation priorisiert, die Arbeit in kurze Sprints geschnitten und dem Kunden nach jedem Sprint lauffähige Software gezeigt. KI-Werkzeuge haben die Entwicklung beschleunigt, jede Änderung wurde von uns geprüft und lief durch Code Review und automatisierte Tests.
+
+#### Ergebnis
+
+Alle Kernfunktionen standen nach fünf Wochen, rechtzeitig zur Frist Ende November. In der Woche danach folgten ein Sicherheits-Review nach OWASP ASVS Level 2, Performance-Tests und die Dokumentation für Anwender, Administratoren und BI-Teams. Über 1.500 automatisierte Tests sichern das Modul ab.
+
+### [KI prüft den Funkverkehr auf das Sicherheitsprotokoll](https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/)
+
+Funkmeldungen werden automatisch transkribiert und nach festen Kriterien bewertet, statt dass Prüfer jede Aufnahme von Hand abhören.
+
+#### Ausgangslage
+
+Im Bergbau ist klare Funkkommunikation sicherheitskritisch. Ein festes Protokoll schreibt Rufzeichen, das Wiederholen von Anweisungen und Bestätigungen vor. Das Unternehmen musste nachweisbar sicherstellen, dass dieses Protokoll eingehalten wird.
+
+Bisher hörten Prüfer die Aufzeichnungen ab und bewerteten sie von Hand. Das war langsam, und die Ergebnisse fielen uneinheitlich aus: Die Kriterien wurden nicht immer gleich streng angewendet.
+
+#### Lösung
+
+Wir haben eine Webanwendung gebaut, in die das Team Funkaufzeichnungen hochlädt. Die KI transkribiert jede Meldung, bewertet die einzelnen Elemente des Protokolls nach einem Ampelsystem und fasst zusammengehörige Meldungen zu Gesprächen zusammen. Fachleute prüfen und korrigieren die Ergebnisse, statt jede Aufnahme selbst abzuhören. Dashboards und ein BI-Bericht zeigen, wo das Protokoll gut eingehalten wird und wo nicht.
+
+Damit die Bewertung verlässlich ist, haben wir eine Messumgebung gebaut: Sie vergleicht KI-Modelle und Prompt-Varianten mit von Hand bewerteten Daten und läuft bei jeder Änderung automatisch mit. Korrigierte Ergebnisse fließen in die Verbesserung der Prompts zurück.
+
+Das System läuft in Azure, mit .NET im Backend, Next.js im Frontend und einer Verarbeitung über Warteschlangen.
+
+#### Vorgehen
+
+Wir haben mit einem Proof of Concept begonnen, der zeigen sollte, ob KI das Protokoll zuverlässig genug bewerten kann. Danach folgte eine Phase, in der wir gezielt an der Genauigkeit gearbeitet haben, und erst dann der Ausbau zum Produkt mit Oberfläche, Benutzerverwaltung und Produktivbetrieb. Vom ersten Prototyp bis zum Produktivstart vergingen rund sechs Monate.
+
+#### Ergebnis
+
+Das System ist im Einsatz. Jede Funkmeldung wird nach denselben Kriterien bewertet, unabhängig davon, wer prüft.
+
+### [Qualitätskontrolle und Rückverfolgbarkeit in einer großen Weinkellerei digitalisiert](https://grundlich.github.io/projekte/digitalisierung-weinkellerei/)
+
+Prüfungen an der Abfülllinie und im Labor liefen über Papier. Heute stoppt die Linie automatisch, wenn etwas nicht stimmt, und bei einem Rückruf ließ sich jede Charge bis zum Lkw zurückverfolgen.
+
+#### Ausgangslage
+
+Vieles lief über Papier und verteilte Ordner: Formulare wurden ausgefüllt, eingescannt und abgelegt, oft doppelt.
+
+An der Abfülllinie mussten die Bediener nach einer festen Zahl abgefüllter Flaschen prüfen, ob Sensoren und Maschinen richtig arbeiten. Schlug eine Prüfung fehl, musste die Linie sofort stoppen, der Vorfall dokumentiert und ein Wartungsauftrag geschrieben werden.
+
+Im Labor wurden Messwerte des Weins erst auf Papier notiert, dann ins ERP-System übertragen und von Hand mit den Grenzwerten verglichen. Lag ein Wert außerhalb, drückte jemand einen Alarmknopf, und erst dann stoppte das Team an der Abfüllung die Maschine. Jeder dieser Schritte war eine Gelegenheit für Fehler oder Verzögerungen.
+
+#### Lösung
+
+Wir haben die kritischen Abläufe Schritt für Schritt digitalisiert und direkt mit den Maschinen verbunden:
+
+- **Abfülllinie:** Eine Tablet-App ersetzt die Prüfformulare. Jede Prüfung ist eine einfache Ja-oder-Nein-Frage, und die App erinnert nach einer festen Zahl von Flaschen an die nächste Prüfung. Fällt eine Prüfung negativ aus oder wird sie versäumt, stoppt die Abfüllanlage automatisch über die SCADA-Anbindung.
+- **Labor:** Messwerte gehen direkt ins System, das sie automatisch mit den Grenzwerten abgleicht und die Abfüllung bei Abweichungen sofort anhält.
+- **Lager und Versand:** Erste Automatisierung von Lagerung und Auftragsabwicklung. Jede Lieferung wird erfasst, bis hin zu der Frage, welche Charge auf welchem Lkw in welche Filiale oder welchen Container ging.
+- **Abteilungsübergreifende Abläufe:** Einführung von Jira im ganzen Unternehmen, mit eigenen Workflows für IT, Instandhaltung und Qualitätssicherung.
+
+#### Ergebnis
+
+Die Prüfungen sind eindeutig, werden nicht mehr vergessen, und die Linie reagiert sofort statt nach einer Kette von Handgriffen. Mit der Automatisierung kamen auch Fehler und Lücken im alten Ablauf ans Licht, die vorher niemand bemerkt hatte.
+
+Als fehlerhafte Glasflaschen einen Rückruf nötig machten, zahlte sich die Rückverfolgbarkeit aus: Statt ganzer Lkw-Ladungen musste nur die tatsächlich betroffene Ware zurückgeholt werden. Das hat dem Unternehmen mehrere Millionen erspart.
+
+### [Fahrtkostenabrechnung im CRM statt in Excel](https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/)
+
+Kilometergeld und Kraftstofferstattung für Hausbesuche werden jetzt direkt in der bestehenden Webanwendung berechnet, abgesichert durch automatisierte und manuelle Tests.
+
+#### Ausgangslage
+
+Pflegekräfte fahren zu Hausbesuchen bei ihren Klienten. Kilometergeld und Kraftstofferstattung wurden von Hand in Excel berechnet, nach vielen Regeln und Nachschlagetabellen. Das war langsam und fehleranfällig, und die Beträge flossen in die Abrechnung an Klienten.
+
+Die bestehende Webanwendung, mit der der Dienst Klienten und Einsätze verwaltet, hatte ihre gesamte Geschäftslogik in Stored Procedures. Dieselbe Logik stand an vielen Stellen, kaum etwas wurde wiederverwendet.
+
+#### Lösung
+
+Ein Umbau der Architektur wäre zu riskant gewesen. Deshalb haben wir die Berechnung dort eingebaut, wo die Logik bereits lag. Weil Regeln mehrfach vorkamen, mussten wir jede betroffene Stelle aufspüren und konsistent anpassen.
+
+Rund um die Berechnungen haben wir eine Testumgebung aufgebaut. Automatisierte Tests und manuelle Prüfungen mit realen Fällen stellen sicher, dass jeder Betrag stimmt.
+
+#### Ergebnis
+
+Die Erstattungen werden jetzt direkt in der Anwendung berechnet, die das Team ohnehin nutzt. Die manuelle Arbeit in Excel entfällt. Beim Abgleich mit der alten Tabelle haben wir außerdem einen Fehler in einer Excel-Formel gefunden, der lange unbemerkt geblieben war.
+
+### [Neun Jahre alte Plattform auf .NET 10 und Angular 21 gebracht](https://grundlich.github.io/projekte/plattform-modernisierung/)
+
+Ein geschäftskritisches Portal für Datenimporte lief auf Versionen ohne Sicherheitsupdates. Wir haben Backend und Frontend auf den aktuellen Stand gebracht, ohne den laufenden Betrieb zu stören.
+
+#### Ausgangslage
+
+Über ein internes Portal steuert das Team die Datenimporte von Autohändlern: Es überwacht, wo jede Lieferung steht, konfiguriert Quellen und Ziele, prüft die Datenqualität und erinnert Händler, deren Daten fehlen. Das Portal ist an ein CRM, eine Integrationsplattform, einen E-Mail-Dienst und einen FTP-Server angebunden.
+
+Die Anwendung wurde 2017 gestartet und über die Jahre von vielen Entwicklern erweitert. Zuletzt lief sie auf .NET Core 3.1 und Angular 12. Beide Versionen erhalten seit Ende 2022 keine Sicherheitsupdates mehr.
+
+#### Lösung
+
+Wir haben das Backend auf .NET 10 und das Frontend auf Angular 21 gehoben, beides Versionen mit Herstellersupport. Dazu gehörten der Umstieg auf Bootstrap 5, das Ersetzen veralteter Pakete und das Beheben bekannter Sicherheitslücken in Abhängigkeiten.
+
+Ein solcher Sprung über mehrere Hauptversionen betrifft fast jede Datei. Wir sind deshalb schrittweise vorgegangen, mit Code Review für jede Änderung und Tests nach jedem Schritt, damit Importe und Abläufe für das Team weiter funktionieren.
+
+Dabei haben wir Logikfehler im Anwendungscode gefunden und behoben, durch die Importe fehlschlugen.
+
+#### Ergebnis
+
+Die Plattform läuft wieder auf unterstützten Versionen und erhält Sicherheitsupdates. Es schlagen weniger Importe fehl. Neue Funktionen entstehen jetzt auf einer aktuellen Basis statt auf Technik von 2021.
+
+### [Vom Microservice-Wildwuchs zum modularen Monolithen](https://grundlich.github.io/projekte/microservices-konsolidierung/)
+
+Das Team konnte seine Microservice-Landschaft kaum noch warten. Wir haben gezeigt, dass ein modularer Monolith der bessere Weg ist, und den Umbau an 13 Services vorgemacht.
+
+#### Ausgangslage
+
+Über die Plattform holen kleine Unternehmen und Selbstständige Angebote für Gewerbeversicherungen ein und schließen sie online ab. Agenten verwalten Policen, Verlängerungen und Kündigungen.
+
+In sechs Jahren war die Plattform auf rund 45 Microservices gewachsen, die über gRPC und einen Message-Bus miteinander sprechen. Dabei waren so ziemlich alle typischen Fehler einer Microservice-Architektur gemacht worden: Fachlich zusammengehörige Teile lagen in getrennten Services, und jede Änderung zog sich durch mehrere davon. Das Team konnte das System kaum noch warten. Neue Entwickler brauchten lange, um überhaupt arbeiten zu können, weil sie für jede Aufgabe viele Services lokal starten oder durch Attrappen ersetzen mussten.
+
+#### Vorgehen
+
+Wir waren zu dritt. Zuerst haben wir in einem Proof of Concept gezeigt, dass ein modularer Monolith für diese Plattform der bessere Weg ist: Fachliche Bereiche bleiben klar getrennte Module, laufen aber in einer gemeinsamen Anwendung.
+
+Danach haben wir den Umbau an einem großen Ausschnitt umgesetzt und 13 eng verbundene Services zusammengeführt:
+
+- Netzwerkaufrufe zwischen den Services wurden zu direkten Aufrufen innerhalb der Anwendung
+- Die Module teilen sich eine gemeinsame Testinfrastruktur, und die automatisierten Testläufe in der CI laufen wieder
+- Compiler-Warnungen wurden bereinigt, damit neue Probleme sofort auffallen
+
+Die Plattform blieb währenddessen im Betrieb. Den Umbau haben wir gemeinsam mit dem internen Team gemacht und dabei gezeigt, wie es geht, damit es den Rest der Anwendung selbst umstellen kann.
+
+#### Ergebnis
+
+Nach Aussage des Kunden ist die Umgebung deutlich weniger komplex, das Team liefert schneller, und die Ziele des Projekts wurden übertroffen. Mit dem umgebauten Ausschnitt als Vorlage kann das interne Team die übrigen Services eigenständig umstellen.
+
+### [Ein selbst gebautes Kanzlei-CRM erweitert und fit für die Zukunft gemacht](https://grundlich.github.io/projekte/kanzlei-crm/)
+
+Single Sign-On, ein Outlook-Add-in für die Aktenablage, Arbeiten mit KI und eine technische Bestandsaufnahme mit erprobtem Plan, wie die Anwendung schrittweise modernisiert werden kann.
+
+#### Ausgangslage
+
+Der Inhaber der Kanzlei, selbst Jurist, hat sich das Programmieren beigebracht und das CRM seiner Kanzlei selbst entwickelt: eine Classic-ASP-Anwendung in VBScript auf IIS, mit der die Kanzlei Mandanten und Akten verwaltet. Über die Jahre ist sie ohne feste Standards gewachsen, mit viel doppeltem Code. Bei einigen Vorhaben stieß er an technische Grenzen.
+
+#### Lösung
+
+Wir haben ihn über mehrere Jahre begleitet:
+
+- **Single Sign-On:** gemeinsam umgesetzt, dazu Unterstützung bei der eigenen Entwicklung, wo es knifflig wurde
+- **Outlook-Add-in:** direkt an das CRM angebunden. Das Team lädt Mandanten und Akten in Outlook und legt E-Mails mit einem Klick in der richtigen Akte ab.
+- **Arbeiten mit KI:** Einrichtung eines KI-Coding-Assistenten, Tipps aus der Praxis und eigene erprobte Erweiterungen, damit er selbst produktiver entwickeln kann
+- **Technische Bestandsaufnahme:** Sicherheitsanalyse, Codekomplexität und Testabdeckung, mit einer priorisierten Liste, was zuerst bereinigt werden sollte
+- **Modernisierungsplan:** schrittweise Ablösung von Classic ASP durch ASP.NET Core und C# nach dem Strangler-Fig-Muster. Neue Teile entstehen modern, alte werden Stück für Stück ersetzt, und die Anwendung bleibt die ganze Zeit in Betrieb. Ein Proof of Concept hat gezeigt, dass der Weg funktioniert.
+
+#### Ergebnis
+
+Die Kanzlei arbeitet mit Single Sign-On und legt E-Mails direkt aus Outlook in ihren Akten ab. Der Inhaber kennt den technischen Zustand seiner Software genau und hat einen erprobten Weg, sie zu modernisieren, ohne bei null anzufangen.
+
+## Produkte (Deutsch)
+
+- [Produkte](https://grundlich.github.io/produkte/): Eigene Produkte, Werkzeuge und Bibliotheken, die wir entwickelt haben und selbst einsetzen. Sie zeigen, wie wir arbeiten, wenn niemand außer uns die Anforderungen schreibt.
+- [Scatter](https://www.scatterapp.io): Kanban- und Canvas-Tool für Projektideen, mit KI-Unterstützung beim Sortieren und Ausarbeiten.
+- [Sprint Derby](https://grundlich.github.io/produkte/): Web-Tool, das Aufgaben und Rollen per animiertem Rennen zufällig verteilt, auf Wunsch mit KI-Namen für die Jockeys.
+- [Pocket Cash](https://grundlich.github.io/produkte/): Offline-First-Desktop-Anwendung für Bank-CSV-Exporte: Ausgaben kategorisieren und Jahres- und Steuerberichte erstellen, ohne Cloud und ohne Telemetrie.
+- [GS1 Parser](https://grundlich.github.io/produkte/): C#-Bibliothek, die GS1-Barcodes ausliest, etwa SSCC, EAN, GLN, Daten und Seriennummern, und sie in strukturierte Daten umwandelt.
+- [Narrate](https://grundlich.github.io/produkte/): Erstellt vertonte Walkthrough-Videos von Web-Anwendungen automatisch: Skript, Browser-Aufzeichnung, Sprachausgabe und fertiges MP4.
+- [Story](https://grundlich.github.io/produkte/): Kommandozeilen-Pipeline für KI-gestützte Geschichten, mit Bild- und Audioerzeugung.
+
+## Kontakt (Deutsch)
+
+- [Kontakt](https://grundlich.github.io/kontakt/): Buchen Sie direkt einen Termin oder schreiben Sie uns. Wir melden uns innerhalb eines Werktags.
+- [Über uns](https://grundlich.github.io/ueber-uns/): Gründlich ist eine Agentur für AI Engineering und digitale Transformation mit Wurzeln in Deutschland. Wir verbinden Beratung, Entwicklung und Betrieb, in Konzernen ebenso wie im Mittelstand, und bauen lieber eine Sache richtig als drei Sachen halb.
+
+## Services (English)
+
+- [Services](https://grundlich.github.io/en/services/): Five areas of expertise, one team: from AI and voice integration to telephony, software and cloud and agile project direction. We plan, build and run, so your solution still works reliably years from now.
+
+### [AI Engineering & Voice AI](https://grundlich.github.io/en/services/ai-engineering-voice-ai/)
+
+We bring AI to where it measurably takes work off your plate, from language models and RAG to speech recognition and speech output, with a clear eye on data protection, cost and reliability.
+
+Not every task needs AI, and not every AI solution lives up to its demo. We first check whether it is worth it, then build solutions that work reliably day to day.
+
+#### Language models, RAG and agents
+
+We connect large language models to your data and systems: assistants that use your documents, analysis of emails, receipts and conversations, and workflows in which AI prepares the work and people make the decisions.
+
+#### Speech and audio
+
+Speech recognition, speech output and voice assistants are part of our everyday work. For regulated environments we can use local models, so no recording leaves your premises. Anti-spoofing and speaker verification protect against fraud with cloned voices.
+
+#### Reliable in operation
+
+We test AI features like any other software. We measure the quality of the answers, watch the costs and document clearly which data goes where.
+
+### [Telecom & Real-Time Audio](https://grundlich.github.io/en/services/telecom-real-time-audio/)
+
+We connect phone systems, contact centres and AI: SIP, RTP and MRCP integrations, IVR and voice assistants that respond in real time during the call.
+
+For many businesses the phone is still the most important channel to their customers. We make sure AI arrives where the conversations happen: in the phone system and the contact centre.
+
+#### The protocols we speak
+
+SIP, SDP, RTP, MRCPv2 and SIPREC are the foundation of every voice integration. We know them from practice, with Asterisk, FreeSWITCH and UniMRCP, and connect speech recognition, speech output and language models through these interfaces.
+
+#### Voice assistants in the call
+
+A voice assistant on the phone has to answer quickly, cope with interruptions and hand over to a person when needed. We build IVR flows and assistants that do exactly that, and measure latency and recognition quality in live operation.
+
+#### Security on the phone
+
+Cloned voices are a growing risk for banks, insurers and contact centres. We integrate the detection of manipulated voices and speaker verification directly into the call flow.
+
+### [Full-Stack, Backend & Integrations](https://grundlich.github.io/en/services/full-stack-backend-integrations/)
+
+We build web applications, backends and integrations that grow with your business, from the database to the interface, all from one team.
+
+Off-the-shelf software rarely fits the processes that make your business what it is. We build software that fits exactly there, and connect it cleanly to the systems you already have.
+
+#### From the database to the interface
+
+We work with TypeScript, React and Next.js on the front end, with Go, C# / .NET, Node.js and Python on the back end, and with SQL and NoSQL databases. We choose the technology for your needs and your team, not for fashion.
+
+#### Integrations that hold
+
+Much of the value is created at the interfaces: to ERP and CRM, to payment providers such as Stripe and Polar, to warehouse and order systems, to single sign-on and directory services. We build these connections to be robust, with tests, retries and monitoring.
+
+#### Built to grow
+
+Readable code, automated tests and documentation are standard for us. So you can develop the software further yourself later, or extend it with us, without lock-in.
+
+### [Digital Transformation, Cloud, DevOps & ITSM](https://grundlich.github.io/en/services/transformation-cloud-devops-itsm/)
+
+We modernise processes, systems and operations, from digitalising the first workflows and migrating to the cloud to monitoring, FinOps and service management.
+
+Digital transformation does not succeed in one big leap, but in many well-planned steps. We connect processes, data and technology so that each step pays off right away.
+
+#### Digitalising processes and data
+
+We start with the workflows: where does information get lost, what is entered twice, which machine data lies unused? From there we build digital processes that genuinely take load off your people.
+
+#### Modernising without downtime
+
+We replace existing systems step by step instead of rebuilding everything at once. We migrate to modern cloud and serverless architectures and modernise .NET platforms while operations keep running.
+
+#### Operations, cost and service
+
+We run systems on AWS, Google Cloud and Azure, with Kubernetes, CI/CD, monitoring, alerting and backups. With FinOps we cut cloud costs through rightsizing, reservations and code and database optimisation. For service we build workflows in Jira Service Management and connect CRM systems such as HubSpot, Salesforce, Dynamics and Zoho.
+
+### [Product Ownership, Agile Delivery & Business Analysis](https://grundlich.github.io/en/services/product-ownership-agile-delivery/)
+
+We take on product ownership, Scrum mastering and requirements analysis in your projects, or build and lead the team that delivers them.
+
+Many projects fail not because of the technology, but because of unclear requirements and missing direction. We make sure everyone involved knows what is being built, why, and when.
+
+#### Product ownership and Scrum
+
+We take on the role of product owner or Scrum master in your team, also in large organisations with many stakeholders. We prioritise by value, keep the backlog clean and make progress visible.
+
+#### Requirements and business cases
+
+With design thinking, workshops and requirements analysis we turn an idea into a solid plan: with a business case, scope, milestones and an honest effort range.
+
+#### Building and leading teams
+
+If you are building your own engineering team, we help with structure, roles, processes and finding the right people, and lead the team until it runs on its own.
+
+## Spec review (English)
+
+- [The first step: a spec review](https://grundlich.github.io/en/services/#spec-review): Two days, €2,490 plus VAT, credited against your project if we build it.
+- [Request a spec review](https://grundlich.github.io/en/contact/?topic=Spec%20review#message): Before you invest in a project, we spend two days working out what you really need. At a fixed price, with a written result that is yours even if you do not continue with us.
+
+## Industries (English)
+
+- [Industries](https://grundlich.github.io/en/industries/): Every industry has its own rules, systems and risks. Here you can see where we are at home and what we typically do there.
+
+### [Automotive, Mobility & Smart City](https://grundlich.github.io/en/industries/automotive-mobility-smart-city/)
+
+Software for vehicles, mobility and connected cities: from infotainment interfaces to smart parking and billing.
+
+Mobility brings hardware, real-time data and demanding users together. Interfaces have to be clear at a glance, even in the vehicle, and platforms have to cope with large amounts of data and many partners.
+
+#### What we do there
+
+We build interfaces and real-time dashboards, modernise platforms and build the processes behind them, from booking to billing. For smart city projects we use design thinking to work out use cases, business cases and prototypes that make a decision possible.
+
+### [Telecommunications & Contact Centres](https://grundlich.github.io/en/industries/telecommunications-contact-centres/)
+
+Omnichannel commerce for telecom providers and AI in the contact centre, connected through SIP, RTP and MRCP right at the phone system.
+
+Telecom providers sell through many channels at once, and their contact centres carry a large part of the customer relationship. Both have to work together reliably, even under heavy load.
+
+#### What we do there
+
+We work in agile teams on shop and commerce platforms, for example on SAP Hybris, and integrate voice assistants, speech recognition and speech output directly into telephony. We analyse calls over SIPREC and detect cloned voices during the call.
+
+### [Public Sector & Defence](https://grundlich.github.io/en/industries/public-sector-defence/)
+
+Citizen and specialist portals, financing processes and live monitoring for administrations, municipalities and defence projects.
+
+Public sector clients need software that lasts, is accessible and is built in a traceable way. Requirements often come from many places, and data has to stay secure.
+
+#### What we do there
+
+We build web and specialist applications for administrations and municipal companies, from portals for job and housing applications to financing and loan processes and inspections in the field. Real-time views, for example of dam levels, make the current situation visible at once.
+
+### [Banking, FinTech & Insurance](https://grundlich.github.io/en/industries/banking-fintech-insurance/)
+
+Payment processing, fraud detection and financing processes, plus protection against voice deepfakes and AI on your own infrastructure.
+
+In financial services, resilience, traceability and data protection come first. Every payment has to arrive, every fraud attempt should be caught early, and sensitive data often must not leave the building.
+
+#### What we do there
+
+We build resilient payment and payout pipelines, financing workflows and fraud detection against fake accounts and suspicious transactions. For the contact centres of banks and insurers we integrate the detection of cloned voices, and we can run AI solutions on local models.
+
+### [Retail, E-Commerce & Logistics](https://grundlich.github.io/en/industries/retail-e-commerce-logistics/)
+
+Omnichannel retail, marketplaces and warehouse and order integrations, with backends that hold up on peak days.
+
+In retail a lot is decided at the hand-offs: between shop and warehouse, between marketplace and carrier, between barcode and database. Errors there cost revenue and trust.
+
+#### What we do there
+
+We build commerce platforms and marketplaces, connect international warehouse and order systems and process GS1 barcodes reliably, down to tracing individual batches. We build the backends behind them to hold up on peak days.
+
+### [Energy, Industry, Maritime & Hardware](https://grundlich.github.io/en/industries/energy-industry-maritime-hardware/)
+
+Digitalising processes and machine data, hardware-related systems and AI that saves energy.
+
+In industry and energy many processes still run on paper or in isolated tools, although the machines have been producing data for a long time. At the same time software here has to deal with hardware, sensors and harsh conditions.
+
+#### What we do there
+
+We digitalise inspection and operating processes, bring machine data together and make it usable, up to automatic reactions on the line. Close to the hardware we work with signal processing, FPGA and Verilog, sensors and firmware, and we develop AI algorithms that save energy.
+
+## Use cases (English)
+
+- [Use cases](https://grundlich.github.io/en/use-cases/): Concrete problems we solve for our clients, with the technologies we use to solve them.
+
+### [Enterprise Voice AI, Telephony & Audio Security](https://grundlich.github.io/en/use-cases/enterprise-voice-ai-telephony/)
+
+Voice assistants and IVR integrations right at the phone system, privacy-friendly on your own infrastructure and protected against cloned voices.
+
+#### AI voice assistants and IVR
+
+Voice assistants for customer service, appointment booking, order taking or industrial voice control, connected through SIP, SDP, RTP, MRCPv2 and SIPREC, with UniMRCP, Asterisk and FreeSWITCH.
+
+#### Voice AI on your own infrastructure
+
+On-premise, privacy-first architectures with local models such as Ollama plus speech-to-text and text-to-speech, for regulated environments where no recording may leave the building.
+
+#### Audio security
+
+Real-time detection of manipulated or cloned voices (voice anti-spoofing and deepfake detection), speaker verification and audio forensics.
+
+### [Scalable Platforms, Payments, Fraud Prevention & Commerce](https://grundlich.github.io/en/use-cases/platforms-payments-fraud-commerce/)
+
+Resilient payment and payout pipelines, real-time fraud detection and commerce platforms connected to ERP, SSO and LDAP.
+
+#### Payments and payouts
+
+Resilient payment, billing and payout pipelines plus financing and loan workflows, built with Go, Node.js, C# / .NET and cloud services among others. We connect payment providers such as Stripe and Polar cleanly, with webhooks, retries and reconciliation.
+
+#### Fraud detection
+
+Real-time detection of fake accounts, abuse of discounts and multiple sign-ups, and suspicious transaction patterns.
+
+#### Commerce and portals
+
+Omnichannel commerce, customer and citizen portals, booking and marketplace platforms, and integrations with SAP Hybris, ERP systems, SSO and LDAP.
+
+### [Digital Transformation, Cloud, FinOps & ITSM](https://grundlich.github.io/en/use-cases/digital-transformation-cloud-finops-itsm/)
+
+Digitalising processes and data, moving legacy systems to the cloud, cutting costs and steering service with clear workflows.
+
+#### Transforming processes and systems
+
+Digital transformation of existing business and operating processes, including data digitalisation, machine data integration, migration to modern serverless and cloud architectures and modernisation of .NET platforms.
+
+#### Cloud operations and FinOps
+
+Operations and optimisation on AWS, Google Cloud and Azure with Kubernetes, CI/CD, monitoring, alerting, backup and disaster recovery and SLA management. With FinOps we cut costs through rightsizing, resource analysis, reservation strategies and code and database optimisation.
+
+#### Service management and CRM
+
+Workflows and escalation processes in Jira Service Management, CRM integrations with HubSpot, Salesforce, Dynamics CRM, Zoho and Airtable, and process automation.
+
+### [Smart City, HMI, Edge AI & Hardware-Related Systems](https://grundlich.github.io/en/use-cases/smart-city-hmi-edge-ai/)
+
+From the IoT idea to the prototype: user interfaces, real-time dashboards, parsers and hardware-related systems with AI at the edge.
+
+#### IoT concepts ready for a decision
+
+Developing IoT concepts, business cases, use cases and prototypes, for example for smart city and smart parking, with design thinking until a decision can be made.
+
+#### Interfaces and data processing
+
+Human-machine interfaces, infotainment interfaces, real-time dashboards, mobile solutions for inspection and field service, and specialised parsers and SDKs, for example for processing GS1 barcodes.
+
+#### Close to the hardware
+
+Signal processing, embedded and hardware prototyping with FPGA and Verilog, sensors and firmware, robotics and drone contexts, and AI algorithms for more sustainability.
+
+## Case studies (English)
+
+- [Case studies](https://grundlich.github.io/en/projects/): Selected work in security technology, mining, insurance, law, automotive, care and beverages. Our team delivered most of these projects at previous employers, before founding Gründlich. That is why we do not name the clients.
+
+### [Scatter: checking ideas honestly and turning them into a plan you can quote](https://grundlich.github.io/en/projects/scatter/)
+
+An AI-powered SaaS product that gathers scattered ideas in one place, assesses them honestly and produces the documents a developer needs to quote the work.
+
+#### Starting point
+
+Ideas end up everywhere: in notes on the phone, in documents, chats and bookmarks. Often there are several versions of the same idea, and nobody knows which one is the latest.
+
+So anyone who wants an idea built usually arrives with a loose note. Before a developer can give a serious quote, the answers to the key questions are missing: who really has the problem, what already exists, and what belongs in the first version?
+
+#### Solution
+
+We built Scatter, a SaaS product that takes an idea from the first note to the handover to a development team:
+
+- **Collect:** paste notes, upload files, capture by email or browser extension. The AI separates ideas and spots duplicates and different versions of the same idea.
+- **Check:** an interview clears up open questions, followed by an honest verdict with a scorecard, research with sources and new angles.
+- **Plan:** the first version is shaped together with the AI, one decision at a time.
+- **Hand over:** at the end are the documents a developer needs to quote the build.
+
+#### Approach
+
+The AI works by fixed rules. It never invents facts: what it doesn't know, it marks as "to verify" and says where to check. It never gives legal advice. Every result can be commented on and revised like a document, and automated comparison tests, not gut feeling, decide which AI model handles which task.
+
+#### Outcome
+
+Scatter is live, with a free plan and a Pro subscription. It shows how we use AI: as a tool that says honestly what it doesn't know and leaves the decision to people.
+
+### [Custom reporting in five weeks instead of four months](https://grundlich.github.io/en/projects/custom-reporting/)
+
+A report builder for distributed operations software that lets users put together their own reports, export them and run them on a schedule.
+
+#### Starting point
+
+One of the manufacturer's customers needed custom reporting on a distributed operations application and delivered an extensive specification. The estimate was two developers from November to January or February. The deadline, however, was the end of November.
+
+#### Solution
+
+We built a reporting module that fits seamlessly into the existing web interface. Users put together their own reports:
+
+- Choose a data area, pick and rename fields, filter, sort and set a time range
+- Preview in the browser, export to Excel or text files
+- Save and version reports, and run them automatically on a schedule
+- Permissions per action, a full audit log of all access and an API for BI tools
+
+The module is built with TypeScript, React, GraphQL and PostgreSQL.
+
+#### Approach
+
+We were a team of two, working closely with the customer's internal IT team. We used Scrum: we prioritised the specification, split the work into short sprints and showed the customer working software after every sprint. AI tools sped up development, and every change was checked by us and went through code review and automated tests.
+
+#### Outcome
+
+All core features were done after five weeks, in time for the end-of-November deadline. The following week brought a security review against OWASP ASVS Level 2, performance tests and documentation for users, administrators and BI teams. More than 1,500 automated tests cover the module.
+
+### [AI checks radio traffic against the safety protocol](https://grundlich.github.io/en/projects/ai-radio-compliance-mining/)
+
+Radio calls are transcribed and scored automatically against fixed criteria, instead of reviewers listening to every recording by hand.
+
+#### Starting point
+
+In mining, clear radio communication is critical to safety. A fixed protocol requires call signs, reading back instructions and confirmations. The company had to be able to prove that this protocol was being followed.
+
+Until then, reviewers listened to the recordings and scored them by hand. It was slow, and the results were inconsistent: the criteria were not always applied equally strictly.
+
+#### Solution
+
+We built a web application where the team uploads radio recordings. AI transcribes every call, scores each element of the protocol with a traffic-light rating and groups related calls into conversations. Specialists review and correct the results instead of listening to every recording themselves. Dashboards and a BI report show where the protocol is followed well and where it is not.
+
+To make the scoring reliable, we built a benchmarking setup: it compares AI models and prompt versions against hand-scored data and runs automatically with every change. Corrected results feed back into improving the prompts.
+
+The system runs on Azure, with .NET in the backend, Next.js in the frontend and queue-based processing.
+
+#### Approach
+
+We started with a proof of concept to show whether AI could score the protocol reliably enough. Then came a phase focused on accuracy, and only after that did we build it out into a product with a user interface, user management and a production environment. From the first prototype to going live took about six months.
+
+#### Outcome
+
+The system is in use. Every radio call is scored against the same criteria, no matter who reviews it.
+
+### [Digitising quality control and traceability at a large winery](https://grundlich.github.io/en/projects/winery-digitalisation/)
+
+Checks on the bottling line and in the lab were done on paper. Now the line stops automatically when something is wrong, and during a recall every batch could be traced to the truck it left on.
+
+#### Starting point
+
+A lot ran on paper and scattered folders: forms were filled in, scanned and filed, often twice.
+
+On the bottling line, operators had to check after a set number of bottles that sensors and machines were working correctly. If a check failed, the line had to stop immediately, the incident had to be documented and a maintenance work order written.
+
+In the lab, measurements of the wine were first written on paper, then typed into the ERP system and compared against the limits by hand. If a value was out of range, someone pressed an alarm button, and only then did the bottling team stop the machine. Every one of these steps was a chance for errors or delays.
+
+#### Solution
+
+We digitised the critical processes step by step and connected them directly to the machines:
+
+- **Bottling line:** a tablet app replaces the check forms. Every check is a simple yes or no question, and the app reminds operators of the next check after a set number of bottles. If a check fails or is missed, the filler stops automatically through the SCADA connection.
+- **Lab:** measurements go straight into the system, which checks them against the limits automatically and stops bottling immediately if a value is out of range.
+- **Warehouse and shipping:** first automation of storage and order processing. Every shipment is recorded, down to which batch went on which truck to which store or container.
+- **Processes across departments:** Jira rolled out across the whole company, with custom workflows for IT, maintenance and compliance.
+
+#### Outcome
+
+Checks are unambiguous, no longer forgotten, and the line reacts immediately instead of after a chain of manual steps. The automation also surfaced errors and gaps in the old process that nobody had noticed before.
+
+When faulty glass bottles made a recall necessary, the traceability paid off: instead of whole truckloads, only the product that was actually affected had to be recalled. That saved the company several million.
+
+### [Travel cost calculation in the CRM instead of Excel](https://grundlich.github.io/en/projects/travel-costs-care-provider/)
+
+Mileage and fuel refunds for home visits are now calculated inside the existing web application, backed by automated and manual tests.
+
+#### Starting point
+
+Carers travel to clients for home visits. Mileage and fuel refunds were calculated by hand in Excel, following many rules and lookup tables. It was slow and error-prone, and the amounts went into what clients were charged.
+
+The existing web application the provider uses to manage clients and visits kept all of its business logic in stored procedures. The same logic appeared in many places, and very little was reused.
+
+#### Solution
+
+Rebuilding the architecture would have been too risky. So we built the calculation where the logic already lived. Because rules were duplicated, we had to track down every affected place and change them consistently.
+
+We built a test harness around the calculations. Automated tests and manual checks against real cases make sure every amount is right.
+
+#### Outcome
+
+Refunds are now calculated inside the application the team already uses, and the manual work in Excel is gone. While comparing against the old spreadsheet, we also found an error in one of its Excel formulas that had gone unnoticed for a long time.
+
+### [Bringing a nine-year-old platform up to .NET 10 and Angular 21](https://grundlich.github.io/en/projects/platform-modernisation/)
+
+A business-critical portal for data imports was running on versions without security updates. We brought the backend and frontend up to date without disrupting day-to-day operations.
+
+#### Starting point
+
+The team uses an internal portal to run data imports from car dealers: it tracks where every delivery stands, configures sources and targets, checks data quality and reminds dealers whose data is missing. The portal is connected to a CRM, an integration platform, an email service and an FTP server.
+
+The application was started in 2017 and extended by many developers over the years. Most recently it ran on .NET Core 3.1 and Angular 12. Neither version has received security updates since the end of 2022.
+
+#### Solution
+
+We moved the backend to .NET 10 and the frontend to Angular 21, both versions with vendor support. This included moving to Bootstrap 5, replacing outdated packages and fixing known security vulnerabilities in dependencies.
+
+A jump across several major versions touches almost every file. So we went step by step, with code review for every change and tests after every step, so that imports and day-to-day workflows kept working for the team.
+
+Along the way we found and fixed logic errors in the application code that were causing imports to fail.
+
+#### Outcome
+
+The platform runs on supported versions again and receives security updates. Fewer imports fail. New features are now built on a current foundation instead of technology from 2021.
+
+### [From microservice sprawl to a modular monolith](https://grundlich.github.io/en/projects/microservices-consolidation/)
+
+The team could barely maintain its microservice landscape. We showed that a modular monolith was the better path and demonstrated the move on 13 services.
+
+#### Starting point
+
+Small businesses and sole traders use the platform to get quotes for business insurance and buy cover online. Agents manage policies, renewals and cancellations.
+
+Over six years the platform had grown to about 45 microservices, talking to each other over gRPC and a message bus. Along the way, nearly every classic microservice mistake had been made: parts that belonged together lived in separate services, and every change cut across several of them. The team could barely maintain the system. New developers needed a long time just to get started, because every task meant running many services locally or replacing them with mocks.
+
+#### Approach
+
+We were a team of three. First we built a proof of concept showing that a modular monolith was the better path for this platform: business areas stay clearly separated modules, but run in one application.
+
+Then we applied it to a large slice and merged 13 closely related services:
+
+- Network calls between the services became direct calls inside the application
+- The modules share one test infrastructure, and the automated test runs in CI work again
+- Compiler warnings were cleaned up so that new problems stand out immediately
+
+The platform stayed in operation throughout. We did the work together with the internal team and showed them how it is done, so they can move the rest of the application over themselves.
+
+#### Outcome
+
+According to the client, the environment is much less complex, the team delivers faster, and the project exceeded its goals. With the converted slice as a blueprint, the internal team can move the remaining services over on its own.
+
+### [Extending a self-built law firm CRM and preparing it for the future](https://grundlich.github.io/en/projects/law-firm-crm/)
+
+Single sign-on, an Outlook add-in for filing emails, working with AI and a technical assessment with a tested plan for modernising the application step by step.
+
+#### Starting point
+
+The firm's owner, a lawyer himself, taught himself to code and built the firm's CRM on his own: a Classic ASP application in VBScript on IIS that the firm uses to manage clients and matters. Over the years it grew without fixed standards and with a lot of duplicated code. For some changes he reached the limits of what he could do himself.
+
+#### Solution
+
+We supported him over several years:
+
+- **Single sign-on:** implemented together, plus help with his own development wherever it got tricky
+- **Outlook add-in:** connected directly to the CRM. The team loads clients and matters in Outlook and files emails into the right matter with one click.
+- **Working with AI:** setting up an AI coding assistant, practical tips and our own tried-and-tested extensions, so he can develop more productively on his own
+- **Technical assessment:** security analysis, code complexity and test coverage, with a prioritised list of what to clean up first
+- **Modernisation plan:** replacing Classic ASP step by step with ASP.NET Core and C#, using the strangler fig pattern. New parts are built on the modern stack, old parts are replaced piece by piece, and the application stays in use the whole time. A proof of concept showed that the approach works.
+
+#### Outcome
+
+The firm works with single sign-on and files emails straight from Outlook into its matters. The owner knows exactly where his software stands technically and has a tested way to modernise it without starting from scratch.
+
+## Products (English)
+
+- [Products](https://grundlich.github.io/en/products/): Products, tools and libraries of our own that we built and use ourselves. They show how we work when nobody but us writes the requirements.
+- [Scatter](https://www.scatterapp.io): Kanban and canvas tool for project ideas, with AI support for sorting and developing them.
+- [Sprint Derby](https://grundlich.github.io/en/products/): Web tool that assigns tasks and roles at random with an animated race, optionally with AI-generated jockey names.
+- [Pocket Cash](https://grundlich.github.io/en/products/): Offline-first desktop application for bank CSV exports: categorise spending and create yearly and tax reports, with no cloud and no telemetry.
+- [GS1 Parser](https://grundlich.github.io/en/products/): C# library that reads GS1 barcodes, such as SSCC, EAN, GLN, dates and serial numbers, and turns them into structured data.
+- [Narrate](https://grundlich.github.io/en/products/): Creates narrated walkthrough videos of web applications automatically: script, browser recording, speech output and a finished MP4.
+- [Story](https://grundlich.github.io/en/products/): Command-line pipeline for AI-assisted stories, with image and audio generation.
+
+## Contact (English)
+
+- [Contact](https://grundlich.github.io/en/contact/): Book a slot directly or send us a message. We reply within one working day.
+- [About](https://grundlich.github.io/en/about/): Gründlich is an agency for AI engineering and digital transformation with roots in Germany. We combine consulting, development and operations, in corporates as well as mid-sized companies, and we would rather do one thing properly than three things halfway.
+
+## Optional
+
+- [Impressum](https://grundlich.github.io/impressum/)
+- [Datenschutz](https://grundlich.github.io/datenschutz/)
+- [Imprint](https://grundlich.github.io/en/imprint/)
+- [Privacy](https://grundlich.github.io/en/privacy/)

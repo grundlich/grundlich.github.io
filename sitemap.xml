@@ -4,330 +4,396 @@
     <loc>https://grundlich.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/use-cases/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/produkte/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/produkte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/produkte/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/ueber-uns/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/ueber-uns/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/ueber-uns/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/kontakt/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/kontakt/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/use-cases/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/products/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/produkte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/produkte/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/about/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/ueber-uns/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/ueber-uns/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/contact/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/kontakt/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/product-ownership-agile-delivery/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/product-ownership-agile-delivery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/product-ownership-agile-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/product-ownership-agile-delivery/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/ai-engineering-voice-ai/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/ai-engineering-voice-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/ai-engineering-voice-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/ai-engineering-voice-ai/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/full-stack-backend-integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/telecom-real-time-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/transformation-cloud-devops-itsm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/product-ownership-agile-delivery/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/product-ownership-agile-delivery/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/product-ownership-agile-delivery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/product-ownership-agile-delivery/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/ai-engineering-voice-ai/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/ai-engineering-voice-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/ai-engineering-voice-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/ai-engineering-voice-ai/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/full-stack-backend-integrations/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/full-stack-backend-integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/telecom-real-time-audio/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/telecom-real-time-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/services/transformation-cloud-devops-itsm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/services/transformation-cloud-devops-itsm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/automotive-mobility-smart-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/energy-industry-maritime-hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/banking-fintech-versicherungen/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/banking-fintech-versicherungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/banking-fintech-insurance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/banking-fintech-versicherungen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/public-sector-defence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/handel-e-commerce-logistik/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/handel-e-commerce-logistik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/retail-e-commerce-logistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/handel-e-commerce-logistik/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/branchen/telekommunikation-contact-center/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/telekommunikation-contact-center/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/telecommunications-contact-centres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/telekommunikation-contact-center/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/automotive-mobility-smart-city/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/automotive-mobility-smart-city/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/energy-industry-maritime-hardware/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/energy-industry-maritime-hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/banking-fintech-insurance/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/banking-fintech-versicherungen/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/banking-fintech-insurance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/banking-fintech-versicherungen/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/public-sector-defence/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/public-sector-defence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/retail-e-commerce-logistics/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/handel-e-commerce-logistik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/retail-e-commerce-logistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/handel-e-commerce-logistik/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/industries/telecommunications-contact-centres/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/branchen/telekommunikation-contact-center/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/industries/telecommunications-contact-centres/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/branchen/telekommunikation-contact-center/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/platforms-payments-fraud-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/smart-city-hmi-edge-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/digital-transformation-cloud-finops-itsm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/enterprise-voice-ai-telephony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/use-cases/platforms-payments-fraud-commerce/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/platforms-payments-fraud-commerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/use-cases/smart-city-hmi-edge-ai/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/smart-city-hmi-edge-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/use-cases/digital-transformation-cloud-finops-itsm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/digital-transformation-cloud-finops-itsm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/use-cases/enterprise-voice-ai-telephony/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/use-cases/enterprise-voice-ai-telephony/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/individuelles-reporting/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/custom-reporting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/kanzlei-crm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/law-firm-crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/microservices-konsolidierung/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/microservices-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/plattform-modernisierung/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/platform-modernisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-radio-compliance-mining/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/scatter/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/scatter/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/scatter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/scatter/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/travel-costs-care-provider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/projekte/digitalisierung-weinkellerei/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/winery-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/custom-reporting/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/custom-reporting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/individuelles-reporting/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/law-firm-crm/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/law-firm-crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/kanzlei-crm/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/microservices-consolidation/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/microservices-consolidation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/microservices-konsolidierung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/platform-modernisation/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/platform-modernisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/plattform-modernisierung/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/ai-radio-compliance-mining/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/ai-radio-compliance-mining/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/scatter/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/scatter/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/scatter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/scatter/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/travel-costs-care-provider/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/travel-costs-care-provider/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/projects/winery-digitalisation/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/projects/winery-digitalisation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/projekte/digitalisierung-weinkellerei/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/impressum/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/impressum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/impressum/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/datenschutz/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/datenschutz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/datenschutz/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/imprint/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/impressum/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/impressum/"/>
   </url>
   <url>
     <loc>https://grundlich.github.io/en/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://grundlich.github.io/datenschutz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://grundlich.github.io/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://grundlich.github.io/datenschutz/"/>
   </url>
 </urlset>

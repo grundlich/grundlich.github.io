@@ -1,0 +1,130 @@
+# Gründlich
+
+> AI engineering and digital transformation for enterprises, SMEs, startups and the public sector. Rooted in Germany.
+
+Gründlich is an agency for AI engineering and digital transformation. The site is published in German and English; each section below lists the pages of one language.
+
+## Leistungen (Deutsch)
+
+- [Leistungen](https://grundlich.github.io/leistungen/): Fünf Kompetenzfelder, ein Team: von KI und Sprach-Integration über Telefonie, Software und Cloud bis zur agilen Steuerung. Wir planen, bauen und betreiben, damit Ihre Lösung auch in Jahren noch zuverlässig läuft.
+- [AI Engineering & Voice AI](https://grundlich.github.io/leistungen/ai-engineering-voice-ai/): Wir bringen KI dorthin, wo sie messbar Arbeit abnimmt, von Sprachmodellen und RAG bis zu Spracherkennung und Sprachausgabe, mit klarem Blick auf Datenschutz, Kosten und Verlässlichkeit.
+- [Telekommunikation & Echtzeit-Audio](https://grundlich.github.io/leistungen/telekommunikation-echtzeit-audio/): Wir verbinden Telefonanlagen, Contact Center und KI: SIP-, RTP- und MRCP-Integrationen, IVR und Sprachassistenten, die im Gespräch in Echtzeit reagieren.
+- [Full-Stack, Backend & Schnittstellen](https://grundlich.github.io/leistungen/full-stack-backend-schnittstellen/): Wir entwickeln Webanwendungen, Backends und Schnittstellen, die mit Ihrem Geschäft wachsen, von der Datenbank bis zur Oberfläche aus einer Hand.
+- [Digitale Transformation, Cloud, DevOps & ITSM](https://grundlich.github.io/leistungen/transformation-cloud-devops-itsm/): Wir modernisieren Prozesse, Systeme und Betrieb, von der Digitalisierung erster Abläufe über die Migration in die Cloud bis zu Monitoring, FinOps und Service-Management.
+- [Product Ownership, Agile Delivery & Business Analysis](https://grundlich.github.io/leistungen/product-ownership-agile-delivery/): Wir übernehmen Product Ownership, Scrum Mastering und Anforderungsanalyse in Ihren Projekten, oder bauen und führen das Team, das sie umsetzt.
+
+## Spec Review (Deutsch)
+
+- [Der Einstieg: Spec Review](https://grundlich.github.io/leistungen/#spec-review): Zwei Tage, 2.490 € zzgl. MwSt., angerechnet, wenn wir Ihr Projekt umsetzen.
+- [Spec Review anfragen](https://grundlich.github.io/kontakt/?topic=Spec%20Review#message): Bevor Sie in ein Projekt investieren, klären wir in zwei Tagen, was Sie wirklich brauchen. Zum Festpreis und mit einem schriftlichen Ergebnis, das Ihnen auch dann gehört, wenn Sie nicht mit uns weitermachen.
+
+## Branchen (Deutsch)
+
+- [Branchen](https://grundlich.github.io/branchen/): Jede Branche hat ihre eigenen Regeln, Systeme und Risiken. Hier sehen Sie, wo wir zu Hause sind und was wir dort typischerweise tun.
+- [Automotive, Mobilität & Smart City](https://grundlich.github.io/branchen/automotive-mobilitaet-smart-city/): Software für Fahrzeuge, Mobilität und vernetzte Städte: von Infotainment-Oberflächen bis zu Smart Parking und Abrechnung.
+- [Telekommunikation & Contact Center](https://grundlich.github.io/branchen/telekommunikation-contact-center/): Omnichannel-Commerce für Telekommunikationsanbieter und KI im Contact Center, über SIP, RTP und MRCP direkt an der Telefonanlage.
+- [Öffentlicher Sektor & Verteidigung](https://grundlich.github.io/branchen/oeffentlicher-sektor-verteidigung/): Bürger- und Fachportale, Finanzierungsprozesse und Live-Monitoring für Verwaltungen, Kommunen und Verteidigungsprojekte.
+- [Banking, FinTech & Versicherungen](https://grundlich.github.io/branchen/banking-fintech-versicherungen/): Zahlungsabwicklung, Betrugserkennung und Finanzierungsprozesse, dazu Schutz vor Voice-Deepfakes und KI auf eigener Infrastruktur.
+- [Handel, E-Commerce & Logistik](https://grundlich.github.io/branchen/handel-e-commerce-logistik/): Omnichannel-Handel, Marktplätze und Lager- und Bestellschnittstellen, mit Backends, die auch an Spitzentagen halten.
+- [Energie, Industrie, Maritim & Hardware](https://grundlich.github.io/branchen/energie-industrie-maritim-hardware/): Digitalisierung von Prozessen und Maschinendaten, hardwarenahe Systeme und KI, die Energie spart.
+
+## Use Cases (Deutsch)
+
+- [Use Cases](https://grundlich.github.io/use-cases/): Konkrete Aufgaben, die wir für unsere Kunden lösen, mit den Technologien, die wir dafür einsetzen.
+- [Enterprise Voice-AI, Telefonie & Audio-Sicherheit](https://grundlich.github.io/use-cases/enterprise-voice-ai-telefonie/): Sprachassistenten und IVR-Integrationen direkt an der Telefonanlage, datenschutzfreundlich auf eigener Infrastruktur und geschützt gegen geklonte Stimmen.
+- [Skalierbare Plattformen, Payments, Fraud Prevention & Commerce](https://grundlich.github.io/use-cases/plattformen-payments-fraud-commerce/): Ausfallsichere Zahlungs- und Auszahlungsstrecken, Betrugserkennung in Echtzeit und Commerce-Plattformen, die an ERP, SSO und LDAP angebunden sind.
+- [Digitale Transformation, Cloud, FinOps & ITSM](https://grundlich.github.io/use-cases/digitale-transformation-cloud-finops-itsm/): Prozesse und Daten digitalisieren, Altsysteme in die Cloud bringen, Kosten senken und den Service mit klaren Workflows steuern.
+- [Smart City, HMI, Edge-AI & hardwarenahe Systeme](https://grundlich.github.io/use-cases/smart-city-hmi-edge-ai/): Von der IoT-Idee bis zum Prototyp: Bedienoberflächen, Echtzeit-Dashboards, Parser und hardwarenahe Systeme mit KI am Rand des Netzes.
+
+## Case Studies (Deutsch)
+
+- [Case Studies](https://grundlich.github.io/projekte/): Ausgewählte Arbeiten aus Sicherheitstechnik, Bergbau, Versicherung, Recht, Automobil, Pflege und Getränkeindustrie. Die meisten Projekte hat unser Team vor der Gründung bei früheren Arbeitgebern umgesetzt. Die Kunden nennen wir deshalb nicht.
+- [Scatter: Ideen ehrlich prüfen und bis zum kalkulierbaren Plan bringen](https://grundlich.github.io/projekte/scatter/): Ein KI-gestütztes SaaS-Produkt, das verstreute Ideen an einem Ort sammelt, sie ehrlich bewertet und daraus die Unterlagen erstellt, mit denen ein Entwickler ein Angebot machen kann.
+- [Individuelles Reporting in fünf Wochen statt vier Monaten](https://grundlich.github.io/projekte/individuelles-reporting/): Ein Report-Baukasten für eine verteilte Betriebssoftware, mit dem Anwender eigene Auswertungen zusammenstellen, exportieren und automatisch ausführen lassen.
+- [KI prüft den Funkverkehr auf das Sicherheitsprotokoll](https://grundlich.github.io/projekte/ki-funkverkehr-bergbau/): Funkmeldungen werden automatisch transkribiert und nach festen Kriterien bewertet, statt dass Prüfer jede Aufnahme von Hand abhören.
+- [Qualitätskontrolle und Rückverfolgbarkeit in einer großen Weinkellerei digitalisiert](https://grundlich.github.io/projekte/digitalisierung-weinkellerei/): Prüfungen an der Abfülllinie und im Labor liefen über Papier. Heute stoppt die Linie automatisch, wenn etwas nicht stimmt, und bei einem Rückruf ließ sich jede Charge bis zum Lkw zurückverfolgen.
+- [Fahrtkostenabrechnung im CRM statt in Excel](https://grundlich.github.io/projekte/fahrtkosten-pflegedienst/): Kilometergeld und Kraftstofferstattung für Hausbesuche werden jetzt direkt in der bestehenden Webanwendung berechnet, abgesichert durch automatisierte und manuelle Tests.
+- [Neun Jahre alte Plattform auf .NET 10 und Angular 21 gebracht](https://grundlich.github.io/projekte/plattform-modernisierung/): Ein geschäftskritisches Portal für Datenimporte lief auf Versionen ohne Sicherheitsupdates. Wir haben Backend und Frontend auf den aktuellen Stand gebracht, ohne den laufenden Betrieb zu stören.
+- [Vom Microservice-Wildwuchs zum modularen Monolithen](https://grundlich.github.io/projekte/microservices-konsolidierung/): Das Team konnte seine Microservice-Landschaft kaum noch warten. Wir haben gezeigt, dass ein modularer Monolith der bessere Weg ist, und den Umbau an 13 Services vorgemacht.
+- [Ein selbst gebautes Kanzlei-CRM erweitert und fit für die Zukunft gemacht](https://grundlich.github.io/projekte/kanzlei-crm/): Single Sign-On, ein Outlook-Add-in für die Aktenablage, Arbeiten mit KI und eine technische Bestandsaufnahme mit erprobtem Plan, wie die Anwendung schrittweise modernisiert werden kann.
+
+## Produkte (Deutsch)
+
+- [Produkte](https://grundlich.github.io/produkte/): Eigene Produkte, Werkzeuge und Bibliotheken, die wir entwickelt haben und selbst einsetzen. Sie zeigen, wie wir arbeiten, wenn niemand außer uns die Anforderungen schreibt.
+- [Scatter](https://www.scatterapp.io): Kanban- und Canvas-Tool für Projektideen, mit KI-Unterstützung beim Sortieren und Ausarbeiten.
+- [Sprint Derby](https://grundlich.github.io/produkte/): Web-Tool, das Aufgaben und Rollen per animiertem Rennen zufällig verteilt, auf Wunsch mit KI-Namen für die Jockeys.
+- [Pocket Cash](https://grundlich.github.io/produkte/): Offline-First-Desktop-Anwendung für Bank-CSV-Exporte: Ausgaben kategorisieren und Jahres- und Steuerberichte erstellen, ohne Cloud und ohne Telemetrie.
+- [GS1 Parser](https://grundlich.github.io/produkte/): C#-Bibliothek, die GS1-Barcodes ausliest, etwa SSCC, EAN, GLN, Daten und Seriennummern, und sie in strukturierte Daten umwandelt.
+- [Narrate](https://grundlich.github.io/produkte/): Erstellt vertonte Walkthrough-Videos von Web-Anwendungen automatisch: Skript, Browser-Aufzeichnung, Sprachausgabe und fertiges MP4.
+- [Story](https://grundlich.github.io/produkte/): Kommandozeilen-Pipeline für KI-gestützte Geschichten, mit Bild- und Audioerzeugung.
+
+## Kontakt (Deutsch)
+
+- [Kontakt](https://grundlich.github.io/kontakt/): Buchen Sie direkt einen Termin oder schreiben Sie uns. Wir melden uns innerhalb eines Werktags.
+- [Über uns](https://grundlich.github.io/ueber-uns/): Gründlich ist eine Agentur für AI Engineering und digitale Transformation mit Wurzeln in Deutschland. Wir verbinden Beratung, Entwicklung und Betrieb, in Konzernen ebenso wie im Mittelstand, und bauen lieber eine Sache richtig als drei Sachen halb.
+
+## Services (English)
+
+- [Services](https://grundlich.github.io/en/services/): Five areas of expertise, one team: from AI and voice integration to telephony, software and cloud and agile project direction. We plan, build and run, so your solution still works reliably years from now.
+- [AI Engineering & Voice AI](https://grundlich.github.io/en/services/ai-engineering-voice-ai/): We bring AI to where it measurably takes work off your plate, from language models and RAG to speech recognition and speech output, with a clear eye on data protection, cost and reliability.
+- [Telecom & Real-Time Audio](https://grundlich.github.io/en/services/telecom-real-time-audio/): We connect phone systems, contact centres and AI: SIP, RTP and MRCP integrations, IVR and voice assistants that respond in real time during the call.
+- [Full-Stack, Backend & Integrations](https://grundlich.github.io/en/services/full-stack-backend-integrations/): We build web applications, backends and integrations that grow with your business, from the database to the interface, all from one team.
+- [Digital Transformation, Cloud, DevOps & ITSM](https://grundlich.github.io/en/services/transformation-cloud-devops-itsm/): We modernise processes, systems and operations, from digitalising the first workflows and migrating to the cloud to monitoring, FinOps and service management.
+- [Product Ownership, Agile Delivery & Business Analysis](https://grundlich.github.io/en/services/product-ownership-agile-delivery/): We take on product ownership, Scrum mastering and requirements analysis in your projects, or build and lead the team that delivers them.
+
+## Spec review (English)
+
+- [The first step: a spec review](https://grundlich.github.io/en/services/#spec-review): Two days, €2,490 plus VAT, credited against your project if we build it.
+- [Request a spec review](https://grundlich.github.io/en/contact/?topic=Spec%20review#message): Before you invest in a project, we spend two days working out what you really need. At a fixed price, with a written result that is yours even if you do not continue with us.
+
+## Industries (English)
+
+- [Industries](https://grundlich.github.io/en/industries/): Every industry has its own rules, systems and risks. Here you can see where we are at home and what we typically do there.
+- [Automotive, Mobility & Smart City](https://grundlich.github.io/en/industries/automotive-mobility-smart-city/): Software for vehicles, mobility and connected cities: from infotainment interfaces to smart parking and billing.
+- [Telecommunications & Contact Centres](https://grundlich.github.io/en/industries/telecommunications-contact-centres/): Omnichannel commerce for telecom providers and AI in the contact centre, connected through SIP, RTP and MRCP right at the phone system.
+- [Public Sector & Defence](https://grundlich.github.io/en/industries/public-sector-defence/): Citizen and specialist portals, financing processes and live monitoring for administrations, municipalities and defence projects.
+- [Banking, FinTech & Insurance](https://grundlich.github.io/en/industries/banking-fintech-insurance/): Payment processing, fraud detection and financing processes, plus protection against voice deepfakes and AI on your own infrastructure.
+- [Retail, E-Commerce & Logistics](https://grundlich.github.io/en/industries/retail-e-commerce-logistics/): Omnichannel retail, marketplaces and warehouse and order integrations, with backends that hold up on peak days.
+- [Energy, Industry, Maritime & Hardware](https://grundlich.github.io/en/industries/energy-industry-maritime-hardware/): Digitalising processes and machine data, hardware-related systems and AI that saves energy.
+
+## Use cases (English)
+
+- [Use cases](https://grundlich.github.io/en/use-cases/): Concrete problems we solve for our clients, with the technologies we use to solve them.
+- [Enterprise Voice AI, Telephony & Audio Security](https://grundlich.github.io/en/use-cases/enterprise-voice-ai-telephony/): Voice assistants and IVR integrations right at the phone system, privacy-friendly on your own infrastructure and protected against cloned voices.
+- [Scalable Platforms, Payments, Fraud Prevention & Commerce](https://grundlich.github.io/en/use-cases/platforms-payments-fraud-commerce/): Resilient payment and payout pipelines, real-time fraud detection and commerce platforms connected to ERP, SSO and LDAP.
+- [Digital Transformation, Cloud, FinOps & ITSM](https://grundlich.github.io/en/use-cases/digital-transformation-cloud-finops-itsm/): Digitalising processes and data, moving legacy systems to the cloud, cutting costs and steering service with clear workflows.
+- [Smart City, HMI, Edge AI & Hardware-Related Systems](https://grundlich.github.io/en/use-cases/smart-city-hmi-edge-ai/): From the IoT idea to the prototype: user interfaces, real-time dashboards, parsers and hardware-related systems with AI at the edge.
+
+## Case studies (English)
+
+- [Case studies](https://grundlich.github.io/en/projects/): Selected work in security technology, mining, insurance, law, automotive, care and beverages. Our team delivered most of these projects at previous employers, before founding Gründlich. That is why we do not name the clients.
+- [Scatter: checking ideas honestly and turning them into a plan you can quote](https://grundlich.github.io/en/projects/scatter/): An AI-powered SaaS product that gathers scattered ideas in one place, assesses them honestly and produces the documents a developer needs to quote the work.
+- [Custom reporting in five weeks instead of four months](https://grundlich.github.io/en/projects/custom-reporting/): A report builder for distributed operations software that lets users put together their own reports, export them and run them on a schedule.
+- [AI checks radio traffic against the safety protocol](https://grundlich.github.io/en/projects/ai-radio-compliance-mining/): Radio calls are transcribed and scored automatically against fixed criteria, instead of reviewers listening to every recording by hand.
+- [Digitising quality control and traceability at a large winery](https://grundlich.github.io/en/projects/winery-digitalisation/): Checks on the bottling line and in the lab were done on paper. Now the line stops automatically when something is wrong, and during a recall every batch could be traced to the truck it left on.
+- [Travel cost calculation in the CRM instead of Excel](https://grundlich.github.io/en/projects/travel-costs-care-provider/): Mileage and fuel refunds for home visits are now calculated inside the existing web application, backed by automated and manual tests.
+- [Bringing a nine-year-old platform up to .NET 10 and Angular 21](https://grundlich.github.io/en/projects/platform-modernisation/): A business-critical portal for data imports was running on versions without security updates. We brought the backend and frontend up to date without disrupting day-to-day operations.
+- [From microservice sprawl to a modular monolith](https://grundlich.github.io/en/projects/microservices-consolidation/): The team could barely maintain its microservice landscape. We showed that a modular monolith was the better path and demonstrated the move on 13 services.
+- [Extending a self-built law firm CRM and preparing it for the future](https://grundlich.github.io/en/projects/law-firm-crm/): Single sign-on, an Outlook add-in for filing emails, working with AI and a technical assessment with a tested plan for modernising the application step by step.
+
+## Products (English)
+
+- [Products](https://grundlich.github.io/en/products/): Products, tools and libraries of our own that we built and use ourselves. They show how we work when nobody but us writes the requirements.
+- [Scatter](https://www.scatterapp.io): Kanban and canvas tool for project ideas, with AI support for sorting and developing them.
+- [Sprint Derby](https://grundlich.github.io/en/products/): Web tool that assigns tasks and roles at random with an animated race, optionally with AI-generated jockey names.
+- [Pocket Cash](https://grundlich.github.io/en/products/): Offline-first desktop application for bank CSV exports: categorise spending and create yearly and tax reports, with no cloud and no telemetry.
+- [GS1 Parser](https://grundlich.github.io/en/products/): C# library that reads GS1 barcodes, such as SSCC, EAN, GLN, dates and serial numbers, and turns them into structured data.
+- [Narrate](https://grundlich.github.io/en/products/): Creates narrated walkthrough videos of web applications automatically: script, browser recording, speech output and a finished MP4.
+- [Story](https://grundlich.github.io/en/products/): Command-line pipeline for AI-assisted stories, with image and audio generation.
+
+## Contact (English)
+
+- [Contact](https://grundlich.github.io/en/contact/): Book a slot directly or send us a message. We reply within one working day.
+- [About](https://grundlich.github.io/en/about/): Gründlich is an agency for AI engineering and digital transformation with roots in Germany. We combine consulting, development and operations, in corporates as well as mid-sized companies, and we would rather do one thing properly than three things halfway.
+
+## Optional
+
+- [Impressum](https://grundlich.github.io/impressum/)
+- [Datenschutz](https://grundlich.github.io/datenschutz/)
+- [Imprint](https://grundlich.github.io/en/imprint/)
+- [Privacy](https://grundlich.github.io/en/privacy/)
